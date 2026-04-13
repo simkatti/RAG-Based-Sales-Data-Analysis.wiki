@@ -1,4 +1,4 @@
-#### Components:
+#### Components
 The system consists of five core components that separate data processing, storage, and the inference
 pipeline:
 * main.py
@@ -18,7 +18,7 @@ pipeline:
 * create_database.py
    * This component acts like an orchestrator that manages the database setup process. When triggered by the user, it calls the parser, chunker, embedder, and database manager.
 
-#### Architecture:
+#### Architecture
 ```mermaid
 graph TD
     %% initialise 
@@ -54,7 +54,7 @@ graph TD
 * RAG framework: LangChain
 * Dataset: [Superstore dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
 
-####Chunking approach
+#### Chunking approach
 
 I implemented a custom chunking function that splits documents based on metadata and chunk size, with
 the chunk size set to 2000 characters. I tested chunk sizes of 500, 1000, and 2000 characters and found that
@@ -70,4 +70,17 @@ whether adding the row would exceed the chunk size limit. If the metadata differ
 exceeded, the function starts a new chunk. The function returns a list of chunks along with a list of
 corresponding metadata.
 
-#### Five sample queries and responses
+#### Challanges/limitations & future improvements
+One of the biggest challenges was determining how to effectively convert the dataset into natural language
+descriptions that the LLM could understand. To improve retrieval accuracy, I implemented a chunking
+function that respects metadata boundaries and the chunk size. This makes the retrieval more accurate if the
+user query contains specific metadata tags. Future improvement could include creating more natural
+language descriptions like comparative analysis (category vs. caterogy) or city analysis. Another future
+improvement could be adding more metadata tags for better accuracy.
+
+
+One limitation of the application is latency. The Ollama Phi-3 Mini sometimes takes several minutes to
+generate a response. For better latency, I changed the retrieval parameter to k=3 instead of k=5. The goal was
+to keep the context window small and reduce the computational load on the hardware by reducing only the
+three most relevant chunks. Future improvements could include adjusting and experimenting with the
+retrieval parameter and experimenting with prompt engineering.
