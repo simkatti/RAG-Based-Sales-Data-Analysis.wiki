@@ -1,5 +1,5 @@
 ### Five sample queries and responses
-### Regional analysis
+#### Regional analysis
 ``` Ask a question or exit with X: Which region has the best sales performance? ```
 
 `According to the provided data, West is listed as having a total profit of 08418.45 with an overall revenue (sales) amounting to 25457.82 during Superstore's operation period from 2014 - 2017. Therefore, the region West has had the best sales performance based on these figures alone and considering profit margins are not a direct metric for total revenue or total profits achieved by regions in this dataset.`
