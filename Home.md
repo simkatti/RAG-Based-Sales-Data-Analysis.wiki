@@ -1,0 +1,1 @@
+This is a course project for University of Helsinkis master level course 'Data Warehousing and Business Intelligence'. This project is a RAG system that uses a sales data set from Kaggle. The app works by having a integrated local LLM that answers users questions about sales, trends, patterns and insight
