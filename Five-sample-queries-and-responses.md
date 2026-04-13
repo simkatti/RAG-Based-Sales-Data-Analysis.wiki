@@ -1,5 +1,4 @@
-### Five sample queries and responses
-#### Regional analysis
+### Regional analysis
 ``` Ask a question or exit with X: Which region has the best sales performance? ```
 
 `According to the provided data, West is listed as having a total profit of 08418.45 with an overall revenue (sales) amounting to 25457.82 during Superstore's operation period from 2014 - 2017. Therefore, the region West has had the best sales performance based on these figures alone and considering profit margins are not a direct metric for total revenue or total profits achieved by regions in this dataset.`
@@ -14,7 +13,7 @@ metadatas.
 
 ***
 
-#### Categorical analysis
+### Categorical analysis
 `Ask a question or exit with X: which sub-category had the highest profit margin?`
 
 `The Items in Sub-category Labels (main category: Office Supplies) had a higher profit margin of 44.42%. This information is based on the given data where it states that these items made 2,486.31 in sales and generated a ,546.25 profit with a total discount given being 5.00. In comparison, Items in Sub-category Tables (main category: Furniture) had negative profits of -7,725.48 from the revenue made by sales worth 06,965.53 with a total discount given at 83.35$. Hence, Office Supplies sub-category is conclusively identified as having the highest profit margin among its counterparts based on this data between January and December of Superstore's operation in 2014 - 2017 timeframe.`
@@ -47,7 +46,7 @@ The generated answer is correct and the similarity search retrieved relevant chu
 
 ***
 
-#### Annual analysis/ Trend analysis
+### Annual analysis/ Trend analysis
 `Ask a question or exit with X: what was the annual profit margin in 2017 and 2016?`
 
 `The annual profit margins for Superstore are as follows based on the provided information: In 2016, Superstore made a total of 09205.6 million in sales with an annual profit of 1795.17 million, which gives us a profit margin of 13.43%. The following year, in 2017, the company generated 33215.26 million from total sales and earned a net income (profit) of 3439.27 million. This results in an annual profit margin for that year being 12.74%. These figures were specifically stated as insufficient data when looking at the monthly context, but they are sufficient to answer this question within the provided time frame without relying on external information or assumptions beyond October-December and January of each respective years.`
@@ -64,7 +63,7 @@ is expected since the query has two metadata tags “2016” and “2017”.
 
 
 ***
-#### Comparative analysis
+### Comparative analysis
 `Ask a question or exit with X: Compare Technology vs. Furniture sales trends`
 
 `As a retail analyst for Superstore during the period of 2014-2017 without access to any knowledge beyond this provided information, I am unable to compare technology versus furniture sales directly since there is insufficient data on technological items within your context. However, I can provide an analysis based solely on the available data for subcategories under 'Furniture' which includes Furnishings (91705.16 $ in sales and 13059.14 $ profit), Tables (-206965.53 $ in sales with -8335.48 $ loss considering a discount of 83.35 $ given, hence the negative sign indicating losses) which includes Furnishings and Chairs (328449.1 $ in sales and 26590.17 $ profit with a total discount of 105.0 $), but not Tables alone as it also involves furniture sub-category data, specifically for Furnishing items within Table category that are already accounted separately from the provided context under 'Furnishings'. A more accurate and comprehensive comparison between Technology sales trends and Furniture sales would require a similar detailed breakdown of tech-related data for Superstore within your specified time frame (2014 - 2017). If you can provide this, I could then offer meaningful insights into their respective performance. Until such information is provided or if further details are needed outside the given context about technology sales at supermarket between these years, any attempt to draw conclusions would be speculative and less reliable without concrete data on tech product categories from Superstore during this period of time in question.`
